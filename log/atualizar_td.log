@@ -3074,3 +3074,89 @@ To https://github.com/tmcnet/tesouro-direto-dados.git
 [2026-11-08 19:36:31] Início da atualização Tesouro Direto
 [2026-11-08 19:36:31] Arquivo copiado com sucesso para o repositório
 [2026-11-08 19:36:31] Arquivo removido do Downloads com sucesso
+[master 98db0e2] Atualização Tesouro Direto (resgate) - 2026-11-08 19:36:31
+ 2 files changed, 87 insertions(+), 59 deletions(-)
+To https://github.com/tmcnet/tesouro-direto-dados.git
+   e819eb5..98db0e2  master -> master
+[2026-11-08 19:36:31] Git push executado com sucesso
+[2026-11-08 19:36:31] Fim da execução
+----------------------------------------
+[2026-11-09 07:24:04] Início da atualização Tesouro Direto
+[2026-11-09 07:24:04] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-09 20:28:36] Início da atualização Tesouro Direto
+[2026-11-09 20:28:36] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-09 20:29:12] Início da atualização Tesouro Direto
+[2026-11-09 20:29:12] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-09 20:34:06] Início da atualização Tesouro Direto
+[2026-11-09 20:34:06] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-09 20:34:43] Início da atualização Tesouro Direto
+[2026-11-09 20:34:43] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-09 20:35:08] Início da atualização Tesouro Direto
+[2026-11-09 20:35:08] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-09 20:36:48] Início da atualização Tesouro Direto
+[2026-11-09 20:36:48] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-10 19:35:07] Início da atualização Tesouro Direto
+[2026-11-10 19:35:07] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-10 19:35:11] Início da atualização Tesouro Direto
+[2026-11-10 19:35:11] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-10 19:35:14] Início da atualização Tesouro Direto
+[2026-11-10 19:35:14] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-13 08:10:10] Início da atualização Tesouro Direto
+[2026-11-13 08:10:10] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-13 08:11:00] Início da atualização Tesouro Direto
+[2026-11-13 08:11:00] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-13 08:11:28] Início da atualização Tesouro Direto
+[2026-11-13 08:11:28] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-14 09:46:01] Início da atualização Tesouro Direto
+[2026-11-14 09:46:01] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-14 09:47:07] Início da atualização Tesouro Direto
+[2026-11-14 09:47:07] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-14 09:48:17] Início da atualização Tesouro Direto
+[2026-11-14 09:48:17] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-14 09:48:24] Início da atualização Tesouro Direto
+[2026-11-14 09:48:24] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-14 20:02:08] Início da atualização Tesouro Direto
+[2026-11-14 20:02:08] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-17 11:39:37] Início da atualização Tesouro Direto
+[2026-11-17 11:39:37] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-17 11:39:38] Início da atualização Tesouro Direto
+[2026-11-17 11:39:38] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-17 11:39:39] Início da atualização Tesouro Direto
+[2026-11-17 11:39:39] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-17 11:40:23] Início da atualização Tesouro Direto
+[2026-11-17 11:40:23] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-17 11:40:26] Início da atualização Tesouro Direto
+[2026-11-17 11:40:26] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-17 11:41:40] Início da atualização Tesouro Direto
+[2026-11-17 11:41:40] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-17 11:41:43] Início da atualização Tesouro Direto
+[2026-11-17 11:41:43] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-17 11:41:44] Início da atualização Tesouro Direto
+[2026-11-17 11:41:44] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-19 09:11:07] Início da atualização Tesouro Direto
+[2026-11-19 09:11:07] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-24 08:33:26] Início da atualização Tesouro Direto
+[2026-11-24 08:33:26] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-24 08:43:25] Início da atualização Tesouro Direto
+[2026-11-24 08:43:25] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-24 08:43:28] Início da atualização Tesouro Direto
+[2026-11-24 08:43:28] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-24 08:45:00] Início da atualização Tesouro Direto
+[2026-11-24 08:45:00] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-24 08:45:00] Início da atualização Tesouro Direto
+[2026-11-24 08:45:00] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-24 08:45:00] Início da atualização Tesouro Direto
+[2026-11-24 08:45:00] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-28 09:11:39] Início da atualização Tesouro Direto
+[2026-11-28 09:11:39] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-28 10:28:22] Início da atualização Tesouro Direto
+[2026-11-28 10:28:22] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-28 10:41:06] Início da atualização Tesouro Direto
+[2026-11-28 10:41:06] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-28 10:41:17] Início da atualização Tesouro Direto
+[2026-11-28 10:41:17] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-30 09:00:28] Início da atualização Tesouro Direto
+[2026-11-30 09:00:28] ERRO: Arquivo rendimento-resgatar.csv não encontrado em Downloads
+[2026-11-30 18:05:09] Início da atualização Tesouro Direto
+[2026-11-30 18:05:09] Arquivo copiado com sucesso para o repositório
+[2026-11-30 18:05:09] Arquivo removido do Downloads com sucesso
